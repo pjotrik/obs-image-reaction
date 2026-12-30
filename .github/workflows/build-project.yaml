@@ -179,11 +179,9 @@ jobs:
 
   ubuntu-build:
     name: Build for Ubuntu 🐧
-    # Disabled: the obsproject PPA only ships OBS 32, plugin needs OBS 33 API
-    if: false
     strategy:
       matrix:
-        os: [ubuntu-24.04]
+        os: [ubuntu-26.04]
     runs-on: ${{ matrix.os }}
     needs: check-event
     defaults:
