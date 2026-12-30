@@ -4,15 +4,19 @@ Image that reacts to sound source.
 ## Installing binaries
 Download the latest version from [releases](https://github.com/pjotrik/obs-image-reaction/releases).
 
-### Windows (OBS 30 or newer)
+### Windows (OBS 33 or newer)
 1. Close OBS.
 2. Extract the `windows-x64` zip.
 3. Move the `libimage-reaction` folder into `C:\ProgramData\obs-studio\plugins\` (create the `plugins` folder if it does not exist).
 
 You should end up with `C:\ProgramData\obs-studio\plugins\libimage-reaction\bin\64bit\libimage-reaction.dll`.
 
-### GNU/Linux
-There is no prebuilt Linux package yet. This plugin needs OBS 33 or newer; build it from source (see below).
+### GNU/Linux (OBS 33 or newer)
+The `.deb` is for Ubuntu 26.04 with OBS from the [obsproject PPA](https://launchpad.net/~obsproject/+archive/ubuntu/obs-studio). It does not work with the Flatpak version of OBS.
+1. Close OBS.
+2. Run `sudo apt install ./libimage-reaction-*-x86_64-linux-gnu.deb` in the download folder.
+
+On other distributions, build it from source (see below).
 
 ### Mac OS
 Try this port from ashmanix: https://github.com/ashmanix/obs-image-reaction .
